@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewDesk - Campus Cafe &amp; Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Responsive Navbar -->
+    <header class="navbar">
+        <div class="logo">Brew<span>Desk</span></div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+        <nav class="nav-links">
+            <a href="#menu">Menu</a>
+            <a href="#combos">Combos</a>
+            <a href="#reserve">Reserve</a>
+            <a href="#reserve">Order (1)</a>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <h1>Fresh Coffee, Better Focus</h1>
+        <p>Handcrafted <b>espresso drinks</b> and <i>warm snacks</i> for late-night study sessions.</p>
+    </section>
+
+    <!-- Menu Grid -->
+    <main id="menu" class="container">
+        <h2>Popular Drinks &amp; Bites</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="img-box box-1">Cold Coffee</div>
+                <h3>Classic Cold Brew</h3>
+                <p>Slow-steeped arabica served chilled over ice.</p>
+                <p class="price">&#8377;149 <del>&#8377;199</del></p>
+                <a href="#reserve" class="btn">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="img-box box-2">Cappuccino</div>
+                <h3>Hazelnut Cappuccino</h3>
+                <p>Rich espresso topped with steamed milk foam.</p>
+                <p class="price">&#8377;169 <del>&#8377;220</del></p>
+                <a href="#reserve" class="btn">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="img-box box-3">Sandwich</div>
+                <h3>Grilled Paneer Wrap</h3>
+                <p>Spiced paneer, mint mayo, and toasted tortilla.</p>
+                <p class="price">&#8377;189 <del>&#8377;249</del></p>
+                <a href="#reserve" class="btn">Order Now</a>
+            </div>
+            <div class="card">
+                <div class="img-box box-4">Brownie</div>
+                <h3>Walnut Choco Brownie</h3>
+                <p>Warm dark-chocolate fudge brownie with walnuts.</p>
+                <p class="price">&#8377;119 <del>&#8377;159</del></p>
+                <a href="#reserve" class="btn">Order Now</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Hours & Combo Deals Table -->
+    <section id="combos" class="container">
+        <h2>Cafe Hours &amp; Student Combos</h2>
+        <table>
+            <caption>BrewDesk Daily Schedule &amp; Offers</caption>
+            <tr>
+                <th>Time Slot</th>
+                <th>Combo Deal</th>
+                <th>Availability</th>
+            </tr>
+            <tr>
+                <td>Morning (8 AM - 12 PM)</td>
+                <td>Coffee + Brownie &mdash; &#8377;229</td>
+                <td rowspan="2">Mon &ndash; Sat</td>
+            </tr>
+            <tr>
+                <td>Evening (4 PM - 9 PM)</td>
+                <td>Cold Brew + Wrap &mdash; &#8377;299</td>
+            </tr>
+            <tr>
+                <td>Late-Night Exam Pass</td>
+                <td colspan="2">Free Refill on Black Coffee + 15% Off with Student ID</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Table & Pre-Order Form -->
+    <section id="reserve" class="container">
+        <h2>Pre-Order or Reserve a Table</h2>
+        <form action="#" method="post" class="order-form">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label for="email">Email ID:</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="item">Select Item:</label>
+            <select id="item">
+                <option>Classic Cold Brew - &#8377;149</option>
+                <option>Hazelnut Cappuccino - &#8377;169</option>
+                <option>Grilled Paneer Wrap - &#8377;189</option>
+                <option>Walnut Choco Brownie - &#8377;119</option>
+            </select>
+
+            <label for="notes">Pickup Time / Notes:</label>
+            <textarea id="notes" rows="3" placeholder="e.g., Less sugar, pickup at 6:30 PM" required></textarea>
+
+            <button type="submit" class="btn">Confirm Booking</button>
+            <button type="reset" class="btn-clear">Reset</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><strong>Name:</strong> Arush Agrahari | <strong>Class:</strong> CSE-04</p>
+        <p>&copy; 2026 BrewDesk Cafe | Built with HTML &amp; CSS</p>
+    </footer>
+
+</body>
+</html>
